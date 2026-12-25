@@ -43,6 +43,8 @@ The table is available as a **tile** for the tile visualization. It only updates
 
 ## Installation
 
+> **Important:** Back up your Symcon system before installing.
+
 ### Via Module Control (recommended)
 
 1. In the Symcon console, open **Core Instances → Module Control**.
