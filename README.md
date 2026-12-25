@@ -43,6 +43,8 @@ Die Tabelle gibt es als **Kachel** für die Kachel-Visualisierung. Sie aktualisi
 
 ## Installation
 
+> **Wichtig:** Vor der Installation ein Backup des Symcon-Systems anlegen.
+
 ### Über Module Control (empfohlen)
 
 1. In der Symcon-Konsole **Kern-Instanzen → Module Control** öffnen.
