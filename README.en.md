@@ -1,5 +1,8 @@
 # SymconVerbraucherMonitor (Consumer Monitor)
 
+> [!CAUTION]
+> **Always back up your Symcon system before installing!**
+
 [Deutsch](README.md) | **English**
 
 An IP-Symcon module that automatically finds the power consumption of all actuators and device instances and shows them in a clear overview. The concept is inspired by the [Profile Monitor](https://github.com/elueckel/Profile-Monitor) and the battery monitoring modules: set it up once, and the module detects matching variables on its own.
